@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ademcan31.github.io/lifeboat/sitemap.xml
